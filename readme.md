@@ -100,7 +100,8 @@ service apache2 status
 
 - Commands Used
 
-```sudo nano Dockerfile
+```
+sudo nano Dockerfile
 
 ```
 
